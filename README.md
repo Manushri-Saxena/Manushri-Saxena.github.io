@@ -11,7 +11,7 @@ A responsive, single-page portfolio built with plain HTML, CSS and JavaScript. N
 
 ## Personalise before publishing
 Search `index.html` for:
-- `your.email@example.com` and replace it with your professional email.
+- manushrisaxena@gmail.com and replace it with your professional email.
 - Add your LinkedIn URL and GitHub profile URL (currently the project links are placeholders).
 - Replace the two “COMING SOON” project cards with real projects once completed.
 - Verify role titles, dates and descriptions in Experience.
